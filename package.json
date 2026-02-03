@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "name": "opencode-auto-fallback",
+  "version": "0.1.0",
+  "description": "Auto-fallback plugin for OpenCode when a model cannot chat",
+  "type": "module",
+  "license": "MIT",
+  "main": "dist/index.js",
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "config.example.json"
+  ],
+  "scripts": {
+    "build": "bun build src/index.ts --outfile dist/index.js --target node",
+    "typecheck": "tsc --noEmit",
+    "prepare": "bun run build"
+  },
+  "dependencies": {
+    "@opencode-ai/plugin": "^1.1.49"
+  },
+  "devDependencies": {
+    "bun-types": "^1.1.30",
+    "typescript": "^5.6.3"
+  }
+}

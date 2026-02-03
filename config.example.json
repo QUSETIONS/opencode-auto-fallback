@@ -1,0 +1,34 @@
+{
+  "enabled": true,
+  "confirmCommand": "/fallback yes",
+  "cancelCommand": "/fallback no",
+  "maxAttempts": 5,
+  "cooldownMs": 8000,
+  "modelCacheMs": 60000,
+  "confirmAutoAppend": true,
+  "confirmCaseInsensitive": true,
+  "requireTextModality": true,
+  "ignoreRetryable": true,
+  "providerErrorPatterns": {
+    "openai": ["does not exist", "invalid model", "not supported"],
+    "anthropic": ["model is not supported", "not allowed"],
+    "google": ["model not found", "unsupported model"]
+  },
+  "modelAllowlist": [],
+  "modelDenylist": [],
+  "statusCodes": [401, 403, 404],
+  "errorPatterns": [
+    "model not found",
+    "not supported",
+    "invalid model",
+    "no api key",
+    "api key",
+    "unauthorized",
+    "forbidden",
+    "access denied"
+  ],
+  "toast": {
+    "variant": "warning",
+    "duration": 8000
+  }
+}
